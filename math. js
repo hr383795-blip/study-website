@@ -1,0 +1,147 @@
+// mat101Data.js
+export const MAT101_DATA = {
+  course: {
+    university: "Daffodil International University (DIU)",
+    courseCode: "MAT101",
+    title: "Mathematics I",
+    focus: "Exam-oriented (Functions, Domain-Range, Continuity, Differentiation, Higher Derivatives, Partial Derivatives)"
+  },
+
+  examAnalysis: {
+    highPriorityTopics: [
+      { topic: "Functions (types)", priority: 5, tags: ["one-one", "onto", "bijective", "even/odd", "periodic", "homogeneous"] },
+      { topic: "Domain & Range", priority: 5, tags: ["rational", "log", "absolute value", "graph-based"] },
+      { topic: "Piecewise Functions", priority: 4, tags: ["define", "graph", "limits"] },
+      { topic: "Continuity", priority: 5, tags: ["LHL/RHL", "limit equals value", "continuous at a point"] },
+      { topic: "Differentiability", priority: 5, tags: ["left/right derivative", "not differentiable cases"] },
+      { topic: "Differentiation Techniques", priority: 4, tags: ["chain rule", "log diff", "trig", "inverse trig", "implicit"] },
+      { topic: "Higher Order Derivatives", priority: 4, tags: ["nth derivative", "standard forms"] },
+      { topic: "Partial Derivatives", priority: 3, tags: ["uxx + uyy", "second partials"] },
+      { topic: "Applications (Velocity)", priority: 3, tags: ["ds/dt", "parametric", "theta-based"] }
+    ],
+
+    expectedQuestions: [
+      {
+        id: "EQ-01",
+        chapter: "Functions",
+        question: "Explain one-one (injective) and onto (surjective) functions with suitable examples.",
+        difficulty: "Easy",
+        marksHint: "2-4"
+      },
+      {
+        id: "EQ-02",
+        chapter: "Domain & Range",
+        question: "Compute the domain and range of a rational function like (ax^2+bx+c)/(x^2+px+q).",
+        difficulty: "Medium",
+        marksHint: "3-4"
+      },
+      {
+        id: "EQ-03",
+        chapter: "Piecewise + Continuity",
+        question: "Given a piecewise function, check continuity at x=0 and/or x=1.",
+        difficulty: "Medium",
+        marksHint: "4-5"
+      },
+      {
+        id: "EQ-04",
+        chapter: "Continuity + Differentiability",
+        question: "Find k so that f(x) is continuous at x=0 and test differentiability at the same point.",
+        difficulty: "Hard",
+        marksHint: "5"
+      },
+      {
+        id: "EQ-05",
+        chapter: "Differentiation",
+        question: "Differentiate a nested function using chain rule, e.g. y = tan[ln(sin(e^(x^2)))].",
+        difficulty: "Hard",
+        marksHint: "4"
+      },
+      {
+        id: "EQ-06",
+        chapter: "Higher Derivatives",
+        question: "Find the nth derivative of y = ln(ax+b)^k or similar standard forms.",
+        difficulty: "Medium",
+        marksHint: "4"
+      },
+      {
+        id: "EQ-07",
+        chapter: "Partial Derivatives",
+        question: "If u(x,y)=ln(x^2+y^2), find u_xx + u_yy.",
+        difficulty: "Medium",
+        marksHint: "3"
+      },
+      {
+        id: "EQ-08",
+        chapter: "Applications",
+        question: "Given s(θ) and t(θ), find instantaneous velocity v = ds/dt.",
+        difficulty: "Medium",
+        marksHint: "4"
+      }
+    ]
+  },
+
+  solvedExamples: [
+    {
+      id: "SE-01",
+      title: "Continuity condition for piecewise function",
+      problem: `f(x)= { tan(kx)/x, x<0 ; 3x+k^2, x>=0 }. Find k for continuity at x=0.`,
+      keyIdea: "Match left-hand limit with right-hand value at x=0",
+      answerOutline: [
+        "LHL: lim x→0- tan(kx)/x = k",
+        "RHL/value: lim x→0+ (3x+k^2) = k^2",
+        "Set k = k^2 => k=1 (non-zero)"
+      ]
+    }
+  ],
+
+  resources: {
+    videos: [
+      {
+        id: "V-01",
+        name: "Khan Academy - Differential Calculus (Free)",
+        type: "playlist",
+        language: "English",
+        url: "https://www.khanacademy.org/math/differential-calculus"
+      },
+      {
+        id: "V-02",
+        name: "MIT OpenCourseWare - Single Variable Calculus (Free)",
+        type: "course",
+        language: "English",
+        url: "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+      }
+      // Add Bangla/DIU specific YouTube playlist links here if you want
+    ],
+    pdfs: [
+      {
+        id: "P-01",
+        name: "Schaum's Outline (Calculus) - Practice-heavy",
+        note: "Search online/library for a free preview or your institute resources"
+      },
+      {
+        id: "P-02",
+        name: "Thomas' Calculus (selected chapters)",
+        note: "Use for theory + examples"
+      }
+      // Add DIU notes/question bank links if you have them
+    ]
+  },
+
+  studyPlanner: {
+    durationDays: 7,
+    plan: [
+      { day: 1, focus: ["Functions", "Types of functions"], tasks: ["Definitions + examples", "Solve 10 short questions"] },
+      { day: 2, focus: ["Domain & Range"], tasks: ["Rational + log + abs", "Solve 15 problems"] },
+      { day: 3, focus: ["Piecewise Functions"], tasks: ["Graph + evaluation", "Solve 8 problems"] },
+      { day: 4, focus: ["Continuity"], tasks: ["LHL/RHL", "Solve 10 continuity problems"] },
+      { day: 5, focus: ["Differentiability"], tasks: ["Test differentiability at point", "Solve 8 problems"] },
+      { day: 6, focus: ["Differentiation + Higher Derivatives"], tasks: ["Chain rule + log diff", "Solve 12 problems"] },
+      { day: 7, focus: ["Full Revision"], tasks: ["Solve 1-2 full past papers (timed)", "Fix weak topics"] }
+    ]
+  },
+
+  ui: {
+    tags: ["MAT101", "DIU", "Exam Prep", "Calculus", "Functions"],
+    lastUpdated: "2026-02-04"
+  }
+};

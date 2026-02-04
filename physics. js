@@ -1,0 +1,644 @@
+// phy101Data.js
+// DIU PHY 101 Exam Prep Data (topics + resources + expected questions + planner)
+
+export const phy101ExamPrep = {
+  meta: {
+    courseCode: "PHY 101",
+    courseTitle:
+      "Physics-I: General Mechanics, Waves & Oscillations, Optics and Atomic & Modern Physics",
+    university: "Daffodil International University (DIU)",
+    focus: "Midterm Preparation",
+    lastUpdated: "2026-02-04",
+  },
+
+  sections: [
+    {
+      id: "analysis",
+      title: "Syllabus Analysis (from previous exams)",
+      note:
+        "High priority topics are repeated frequently in Fall 2023, Fall 2024, Spring 2025, Summer/Fall 2025 papers.",
+      groups: [
+        {
+          priority: "HIGH",
+          colorTag: "danger",
+          topics: [
+            {
+              name: "Simple Harmonic Motion (SHM)",
+              subtopics: [
+                "SHM equation & parameters (A, ω, φ)",
+                "Time period (T), frequency (f), angular frequency (ω)",
+                "Velocity & acceleration (v, a) and maxima",
+                "Energy in SHM (prove total energy constant)",
+                "Phase, epoch, phase difference",
+              ],
+            },
+            {
+              name: "Projectile Motion",
+              subtopics: [
+                "Time of flight",
+                "Range",
+                "Maximum height",
+                "Projectile from height (time, range, impact velocity)",
+                "Trajectory proof (parabolic path)",
+              ],
+            },
+            {
+              name: "Circular Motion",
+              subtopics: [
+                "Centripetal acceleration (ac)",
+                "Tangential acceleration (at)",
+                "Resultant acceleration and angle with radius vector",
+              ],
+            },
+            {
+              name: "Friction",
+              subtopics: [
+                "Force vs friction graph",
+                "Inclined plane with friction (acceleration)",
+                "Pulling at an angle (normal force changes)",
+              ],
+            },
+            {
+              name: "Waves",
+              subtopics: [
+                "Transverse vs longitudinal",
+                "Standing wave formation & equation",
+                "Damping vs resonance",
+              ],
+            },
+          ],
+        },
+        {
+          priority: "MEDIUM",
+          colorTag: "warning",
+          topics: [
+            {
+              name: "Moment of Inertia",
+              subtopics: [
+                "Definition & significance",
+                "Moment of inertia of circular disc (derivation)",
+                "Practical importance",
+              ],
+            },
+            {
+              name: "Energy Concepts",
+              subtopics: ["Energy conservation in oscillations/SHM problems"],
+            },
+            {
+              name: "Standing Waves (deep practice)",
+              subtopics: [
+                "Two waves superposition → standing wave",
+                "Node/antinode concept",
+              ],
+            },
+          ],
+        },
+        {
+          priority: "LOW",
+          colorTag: "success",
+          topics: [
+            { name: "Center of Mass", subtopics: ["Definition + simple cases"] },
+            { name: "Damped Oscillations", subtopics: ["Theory + graph idea"] },
+            { name: "Resonance (theory)", subtopics: ["Examples & applications"] },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "expected",
+      title: "Expected Questions (Next Exam)",
+      categories: [
+        {
+          type: "Theory",
+          items: [
+            "Prove that total energy of SHM remains constant.",
+            "Define and compare damping and resonance.",
+            "Draw and explain force vs friction graph.",
+            "Differentiate transverse and longitudinal waves.",
+            "Explain standing wave formation with equation.",
+          ],
+        },
+        {
+          type: "Numericals",
+          items: [
+            "Given SHM equation → find T, ω, vmax, amax and displacement at given t.",
+            "Projectile at 30° from height → time, range, impact velocity.",
+            "Circular motion with v(t) → compute ac, at and angle.",
+            "Inclined plane with friction → acceleration along plane.",
+            "Horizontal projectile from height → time, distance, impact velocity.",
+          ],
+        },
+      ],
+      probabilityTip:
+        "Very likely: 2 SHM numericals + 2 projectile/circular numericals.",
+    },
+
+    {
+      id: "methods",
+      title: "Solving Methods (Quick Steps)",
+      blocks: [
+        {
+          name: "SHM Universal Steps",
+          steps: [
+            "Match given equation with y = A sin(ωt + φ) or y = A cos(ωt + φ).",
+            "Identify amplitude A and angular frequency ω.",
+            "Compute T = 2π/ω and f = 1/T.",
+            "Compute vmax = Aω and amax = Aω².",
+            "For phase difference: Δφ = ωΔt (in radians).",
+          ],
+          formulas: [
+            "T = 2π/ω",
+            "vmax = Aω",
+            "amax = Aω²",
+            "Δφ = ωΔt",
+          ],
+        },
+        {
+          name: "Projectile Motion Steps",
+          steps: [
+            "Resolve velocity: ux = u cosθ, uy = u sinθ.",
+            "Use vertical motion to find time (y-equation).",
+            "Use horizontal motion to find range: R = ux * t.",
+            "Impact speed: v = √(vx² + vy²).",
+          ],
+          formulas: ["ux = u cosθ", "uy = u sinθ", "R = ux t"],
+        },
+        {
+          name: "Circular Motion Steps",
+          steps: [
+            "Compute tangential acceleration: at = dv/dt.",
+            "Compute centripetal acceleration: ac = v²/r.",
+            "Resultant angle with radius: tanθ = at/ac.",
+          ],
+          formulas: ["at = dv/dt", "ac = v²/r", "tanθ = at/ac"],
+        },
+        {
+          name: "Inclined Plane + Friction Steps",
+          steps: [
+            "Resolve forces along plane: mg sinθ downward.",
+            "Normal: N = mg cosθ (if no other vertical forces).",
+            "Friction: f = μN (opposes motion).",
+            "Net force = mg sinθ − f ; a = Fnet/m.",
+          ],
+          formulas: ["N = mg cosθ", "f = μN", "a = (mg sinθ − μmg cosθ)/m"],
+        },
+      ],
+    },
+
+    {
+      id: "resources",
+      title: "Free Resources (Videos + PDFs)",
+      note:
+        "Use these as search links/labels on your site. Keep them as text to avoid copyright issues.",
+      videos: [
+        {
+          platform: "YouTube",
+          channelOrSource: "Khan Academy",
+          topics: ["SHM", "Waves", "Energy", "Projectile Motion"],
+          searchQueries: [
+            "Khan Academy simple harmonic motion",
+            "Khan Academy projectile motion",
+            "Khan Academy standing waves",
+          ],
+        },
+        {
+          platform: "YouTube",
+          channelOrSource: "MIT OpenCourseWare",
+          topics: ["Classical Mechanics basics", "Oscillations"],
+          searchQueries: [
+            "MIT OCW oscillations lecture",
+            "MIT OCW classical mechanics projectile motion",
+          ],
+        },
+        {
+          platform: "YouTube",
+          channelOrSource: "Physics Wallah",
+          topics: ["SHM", "Projectile", "Friction", "Circular motion"],
+          searchQueries: [
+            "Physics Wallah SHM",
+            "Physics Wallah projectile motion",
+            "Physics Wallah friction inclined plane",
+          ],
+        },
+      ],
+      pdfs: [
+        {
+          name: "OpenStax College Physics (Free)",
+          topics: ["Motion in 2D", "Oscillations", "Waves"],
+          howToFind: "Search: OpenStax College Physics PDF",
+        },
+        {
+          name: "MIT OCW Lecture Notes (Free PDFs)",
+          topics: ["Mechanics", "Oscillations"],
+          howToFind: "Search: MIT OCW classical mechanics lecture notes pdf",
+        },
+      ],
+    },
+
+    {
+      id: "planner",
+      title: "7-Day Study Planner",
+      days: [
+        {
+          day: 1,
+          focus: "SHM Theory + Basics",
+          tasks: ["Learn SHM equation & meanings", "Practice 5 SHM numericals"],
+          timeSplit: { theoryMin: 90, practiceMin: 90, revisionMin: 30 },
+        },
+        {
+          day: 2,
+          focus: "SHM Advanced",
+          tasks: [
+            "Energy in SHM proof",
+            "Phase/epoch problems",
+            "Practice 8 SHM numericals",
+          ],
+          timeSplit: { theoryMin: 60, practiceMin: 150, revisionMin: 30 },
+        },
+        {
+          day: 3,
+          focus: "Projectile Motion",
+          tasks: [
+            "Formulas + derivations",
+            "Trajectory (parabola) proof",
+            "Practice 10 projectile numericals",
+          ],
+          timeSplit: { theoryMin: 75, practiceMin: 135, revisionMin: 30 },
+        },
+        {
+          day: 4,
+          focus: "Circular Motion",
+          tasks: [
+            "ac, at, resultant & angle",
+            "Practice 8 circular numericals",
+            "Mixed set (projectile + circular) 5 questions",
+          ],
+          timeSplit: { theoryMin: 60, practiceMin: 150, revisionMin: 30 },
+        },
+        {
+          day: 5,
+          focus: "Friction + Inclined Plane",
+          tasks: [
+            "Force vs friction graph",
+            "Inclined plane with μ problems",
+            "Pulling at an angle problems",
+          ],
+          timeSplit: { theoryMin: 75, practiceMin: 135, revisionMin: 30 },
+        },
+        {
+          day: 6,
+          focus: "Waves + Standing Waves",
+          tasks: [
+            "Transverse vs longitudinal",
+            "Standing wave equation and explanation",
+            "Damping vs resonance",
+            "Practice 5 theory answers (written)",
+          ],
+          timeSplit: { theoryMin: 120, practiceMin: 90, revisionMin: 30 },
+        },
+        {
+          day: 7,
+          focus: "Full Revision + Mock",
+          tasks: [
+            "Solve 2 previous question sets",
+            "Make formula sheet (1 page)",
+            "Review weak areas",
+          ],
+          timeSplit: { theoryMin: 60, practiceMin: 180, revisionMin: 60 },
+        },
+      ],
+    },
+  ],
+};
+
+// Optional helper: quick list of most repeated topics for a homepage
+export const phy101TopHits = [
+  "SHM (equation, T, vmax, amax, energy, phase)",
+  "Projectile motion (from height, 30°, time/range/impact speed)",
+  "Circular motion (ac, at, resultant angle)",
+  "Friction (graph, inclined plane, pulling at angle)",
+  "Standing waves + damping vs resonance",
+];
+// se212Data.js
+export const se212Data = {
+  course: {
+    code: "SE212",
+    title: "Software Requirement Specification & Analysis",
+    university: "Daffodil International University (DIU)",
+  },
+
+  importantTopics: [
+    {
+      id: "t1",
+      title: "Requirement Engineering Basics",
+      points: [
+        "Requirement Engineering overview",
+        "User requirements vs System requirements",
+        "Stakeholders identification",
+        "Requirement types & constraints",
+      ],
+      examWeight: "High",
+    },
+    {
+      id: "t2",
+      title: "Functional vs Non-Functional Requirements",
+      points: [
+        "Functional requirements (features)",
+        "Non-functional requirements (quality attributes)",
+        "Examples: security, usability, performance, reliability, scalability",
+      ],
+      examWeight: "Very High",
+    },
+    {
+      id: "t3",
+      title: "Feasibility Study",
+      points: [
+        "Technical feasibility",
+        "Economic feasibility",
+        "Operational feasibility",
+        "Schedule feasibility (sometimes asked)",
+        "Feasibility analysis based on scenario",
+      ],
+      examWeight: "Very High",
+    },
+    {
+      id: "t4",
+      title: "Requirement Elicitation Techniques",
+      points: [
+        "Interview",
+        "Questionnaire / Survey",
+        "Observation",
+        "Workshops / Focus group",
+        "Prototyping",
+        "Document analysis",
+        "Justification + drawbacks of not-chosen techniques",
+      ],
+      examWeight: "Very High",
+    },
+    {
+      id: "t5",
+      title: "User Profile / Persona",
+      points: [
+        "Background, goals, pain points",
+        "Skill level & device preference",
+        "Interaction steps with the system",
+        "Persona format for student/doctor/volunteer/rider/admin etc.",
+      ],
+      examWeight: "High",
+    },
+    {
+      id: "t6",
+      title: "SRS (Software Requirement Specification)",
+      points: [
+        "SRS purpose & scope",
+        "Functional requirements list",
+        "Non-functional requirements list",
+        "Constraints, assumptions, dependencies",
+        "Basic IEEE-style structure (simple exam version)",
+      ],
+      examWeight: "High",
+    },
+    {
+      id: "t7",
+      title: "Use Case Diagram (UML)",
+      points: [
+        "Actors, use cases, system boundary",
+        "Include/Extend (basic)",
+        "Scenario-based use case diagram drawing practice",
+      ],
+      examWeight: "Very High",
+    },
+  ],
+
+  questionPatterns: [
+    {
+      id: "p1",
+      pattern: "Analyze scenario & identify Functional + Non-Functional requirements",
+      tips: [
+        "Write 8–12 FR and 6–10 NFR",
+        "Use bullet points for clarity",
+        "Mention security + usability + performance in NFR",
+      ],
+    },
+    {
+      id: "p2",
+      pattern: "Select elicitation technique(s) and justify choice",
+      tips: [
+        "If participants huge → Questionnaire/Survey",
+        "If expert stakeholders → Interview",
+        "If workflow matters → Observation",
+        "If need quick validation → Prototyping",
+      ],
+    },
+    {
+      id: "p3",
+      pattern: "Discuss drawbacks of alternative techniques not chosen",
+      tips: [
+        "Interview: time-consuming, costly",
+        "Survey: shallow answers, misunderstanding risk",
+        "Observation: privacy + limited coverage",
+        "Workshops: scheduling difficulty",
+      ],
+    },
+    {
+      id: "p4",
+      pattern: "Create user profile/persona for a given user",
+      tips: [
+        "Include: name, age range, role, goals, frustrations",
+        "Add: device usage + tech skill",
+        "Write: interaction steps with system",
+      ],
+    },
+    {
+      id: "p5",
+      pattern: "Write SRS for the scenario",
+      tips: [
+        "Keep structure: Intro → FR → NFR → Constraints → Assumptions",
+        "Use numbering: FR-1, FR-2...",
+        "Use short, testable statements",
+      ],
+    },
+    {
+      id: "p6",
+      pattern: "Draw Use Case Diagram based on scenario/SRS",
+      tips: [
+        "List actors first, then use cases",
+        "Add Admin actor when management exists",
+        "Connect payment/authentication as separate use cases",
+      ],
+    },
+  ],
+
+  expectedNextExam: {
+    likelySystems: [
+      "Online booking / ticketing system",
+      "Ride sharing / delivery app",
+      "Hospital Management System (HMS)",
+      "Mobile financial transaction system",
+      "Campus admission / management system",
+      "Disaster relief / volunteer coordination system",
+    ],
+    mostLikelyQuestionCombo: [
+      "Functional + Non-Functional requirements",
+      "Elicitation technique (with justification)",
+      "User profile/persona",
+      "Use case diagram",
+    ],
+  },
+
+  answerTemplates: {
+    functionalRequirementsTemplate: [
+      "FR-1: User can register and log in using email/phone.",
+      "FR-2: User can view and search available services/items.",
+      "FR-3: User can create a request/booking/order.",
+      "FR-4: System sends confirmation via SMS/email/app notification.",
+      "FR-5: Admin can manage users, services, and reports.",
+    ],
+    nonFunctionalRequirementsTemplate: [
+      "NFR-1 (Security): Must encrypt sensitive data and use secure authentication.",
+      "NFR-2 (Performance): Key screens should load within 2 seconds under normal load.",
+      "NFR-3 (Availability): System should be available 99.5% monthly uptime.",
+      "NFR-4 (Usability): UI should be simple and mobile-friendly.",
+      "NFR-5 (Reliability): Transaction records must be consistent and recoverable.",
+      "NFR-6 (Scalability): Must support increasing users without major performance loss.",
+    ],
+    feasibilityTemplate: {
+      technical: [
+        "Required tech stack availability (web/app, database, maps, payment, cloud)",
+        "Integration feasibility (SMS, payment gateway, GPS, QR, etc.)",
+        "Security and data protection feasibility",
+      ],
+      economic: [
+        "Development + hosting + maintenance cost estimation",
+        "Benefit: time saving, better service delivery, reduced manual work",
+        "ROI / long-term sustainability",
+      ],
+      operational: [
+        "User adoption and training needs",
+        "Support & admin operations",
+        "Workflow fit with real environment",
+      ],
+      schedule: [
+        "Time planning for MVP + full release",
+        "Risk of delays (integration, testing, stakeholder approvals)",
+      ],
+    },
+    personaTemplate: {
+      fields: [
+        "Name",
+        "Role",
+        "Background",
+        "Goals",
+        "Pain Points",
+        "Tech Skill Level",
+        "Devices Used",
+        "Typical Interaction Steps",
+      ],
+    },
+  },
+
+  freeResources: {
+    videos: [
+      {
+        title: "Requirement Engineering (Bangla) — search on YouTube",
+        searchQuery: "Requirement Engineering Bangla",
+        tags: ["Requirement Engineering", "Basics"],
+      },
+      {
+        title: "Elicitation Techniques — search on YouTube",
+        searchQuery: "Requirement Elicitation Techniques Bangla",
+        tags: ["Elicitation", "Interview", "Survey"],
+      },
+      {
+        title: "Use Case Diagram UML — search on YouTube",
+        searchQuery: "Use Case Diagram Bangla UML",
+        tags: ["UML", "Use Case"],
+      },
+      {
+        title: "Functional vs Non-Functional Requirements — search on YouTube",
+        searchQuery: "Functional vs Non Functional Requirements Bangla",
+        tags: ["FR", "NFR"],
+      },
+    ],
+    pdfs: [
+      {
+        title: "SRS Template PDF",
+        searchQuery: "IEEE SRS template PDF",
+        tags: ["SRS", "IEEE"],
+      },
+      {
+        title: "Requirement Engineering Notes PDF",
+        searchQuery: "Requirement Engineering lecture notes PDF",
+        tags: ["Notes"],
+      },
+      {
+        title: "Use Case Diagram Tutorial PDF",
+        searchQuery: "Use case diagram tutorial PDF",
+        tags: ["UML"],
+      },
+    ],
+  },
+
+  studyPlanner: [
+    {
+      day: 1,
+      focus: "Basics + Stakeholders + FR vs NFR",
+      tasks: [
+        "Read requirement engineering overview",
+        "Practice writing FR/NFR from 1 scenario",
+        "List stakeholders for 2 systems",
+      ],
+    },
+    {
+      day: 2,
+      focus: "Feasibility Study",
+      tasks: [
+        "Learn technical/economic/operational feasibility",
+        "Write feasibility for 2 scenarios",
+      ],
+    },
+    {
+      day: 3,
+      focus: "User Profile / Persona",
+      tasks: [
+        "Write persona for Student + Volunteer",
+        "Write persona for Doctor/Rider (any one)",
+      ],
+    },
+    {
+      day: 4,
+      focus: "Elicitation Techniques",
+      tasks: [
+        "Learn 6 techniques + when to use",
+        "Write justification for 3 scenarios",
+        "Write drawbacks of not-chosen techniques",
+      ],
+    },
+    {
+      day: 5,
+      focus: "SRS Writing",
+      tasks: [
+        "Write one full SRS (simple exam format)",
+        "Add FR + NFR + constraints + assumptions",
+      ],
+    },
+    {
+      day: 6,
+      focus: "Use Case Diagram",
+      tasks: [
+        "Practice 3 use case diagrams (booking, ride, HMS)",
+        "Label actors/use cases clearly",
+      ],
+    },
+    {
+      day: 7,
+      focus: "Full Revision + Solve Past Questions",
+      tasks: [
+        "Solve 2 complete past papers",
+        "Revise templates",
+        "Quick review of high-weight topics",
+      ],
+    },
+  ],
+};

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Study Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header-inner">
+      <div>
+        <h1>Study Hub</h1>
+        <p class="muted">Timer • Courses • Resources • Exam Prep</p>
+      </div>
+      <nav class="nav">
+        <a href="#timer">Timer</a>
+        <a href="#courses">Courses</a>
+        <a href="#exam">Exam</a>
+        <a href="#questions">Questions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- TIMER -->
+    <section id="timer" class="card">
+      <h2>Study Timer</h2>
+      <p class="muted">Use Pomodoro or set your own minutes.</p>
+
+      <div class="timer-grid">
+        <div class="timer-box">
+          <div class="time" id="timeDisplay">25:00</div>
+          <div class="muted" id="timerLabel">Focus</div>
+
+          <div class="btn-row">
+            <button id="startBtn" class="btn primary">Start</button>
+            <button id="pauseBtn" class="btn">Pause</button>
+            <button id="resetBtn" class="btn">Reset</button>
+          </div>
+
+          <div class="btn-row">
+            <button id="focusBtn" class="btn">25m Focus</button>
+            <button id="breakBtn" class="btn">5m Break</button>
+            <button id="longBreakBtn" class="btn">15m Break</button>
+          </div>
+        </div>
+
+        <div class="timer-box">
+          <h3>Custom Timer</h3>
+          <label class="label">Minutes</label>
+          <input id="customMinutes" type="number" min="1" max="999" value="30" class="input" />
+          <button id="setCustomBtn" class="btn primary full">Set</button>
+
+          <hr class="sep" />
+
+          <h3>Session Notes</h3>
+          <textarea id="sessionNotes" class="textarea" placeholder="What will you study now?"></textarea>
+          <button id="saveNotesBtn" class="btn full">Save Notes (local)</button>
+          <p class="muted small">Saved in your browser (no login needed).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section id="courses" class="card">
+      <div class="row">
+        <div>
+          <h2>Courses & Topics</h2>
+          <p class="muted">Edit the content in <code>data.js</code>.</p>
+        </div>
+        <input id="searchInput" class="input" placeholder="Search topics/resources..." />
+      </div>
+
+      <div id="coursesContainer" class="grid"></div>
+    </section>
+
+    <!-- EXAM -->
+    <section id="exam" class="card">
+      <h2>Exam Preparation</h2>
+      <div class="grid two">
+        <div class="panel">
+          <h3>Important Topics</h3>
+          <ul id="importantTopics"></ul>
+        </div>
+        <div class="panel">
+          <h3>Expected Questions (Next Exam)</h3>
+          <ul id="expectedQuestions"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUESTIONS -->
+    <section id="questions" class="card">
+      <h2>Previous Exam Questions (Solved)</h2>
+      <p class="muted">Add more Q&A in <code>data.js</code>.</p>
+      <div id="qaContainer" class="stack"></div>
+    </section>
+
+    <footer class="footer muted small">
+      Built for study • Free hosting ready (GitHub Pages / Cloudflare Pages)
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
